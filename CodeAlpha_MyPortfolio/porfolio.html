@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Porfolio</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" >
+</head>
+<body>
+    <header>
+    <h1><span>My</span>Porfolio</h1>
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+      <nav id="nav">
+        <a href="#about">About</a>
+        <a href="#skill">Skills</a>
+        <a href="#project">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <section id="home">
+      <div class="hero">
+       <div class="tej">
+    <h1 id="one">Hi, I'm <span>Tejan</span> Das <br>
+     A passionate Frontend Web Developer!</h1>
+    </div> 
+    </div>
+    </section>
+    <section id="about">
+      <h1>About</h1>
+      <div class="about">
+        <div class="para">
+           <img src="web.jpg" alt="pic"> 
+           <br>
+        <p>I'm a enthusiastic web-developer currently focused on frontend development. <br>
+           My journey began with a curiosity for how websites work, which quickly <br>
+           turned into a passion. <br>
+           I have worked learning HTML,CSS, and JavaScript, and have some project along <br>
+           the way. I love solving problems and turning ideas into interactive <br>
+           websites. <br>
+           When I'm not coding, I explore new tech trends, watching tutorials, or <br>
+           sketching UI designs.
+        </p>
+       
+        </div>
+      </div>
+    </section>
+    <section id="skill">
+        <h1>Skills</h1>
+        <div class="skill">
+          <div class="zero">
+            <ul>
+              <li>HTML5</li>
+              Sematic structure and clean markup. <br><br>
+              <li>CSS</li>
+              Responsive design,flexbox,Grid. <br><br>
+              <li>JavaScript</li>
+              DOM Manipulation,functions,interactivity. <br><br>
+              <li>Bootstrap</li>
+              Fast Prototyping and layout System. <br><br>
+              <li>Git & GitHub</li>
+              Version Control and hosting Projects. <br><br>
+              <li>Responsive Design</li>
+              Mobile-friendly Approach. <br><br>
+              <li>Currently learning React Js</li>
+            </ul>
+
+          </div>
+        </div>
+</section>
+          
+          <section id="project">
+            <h1>Projects</h1>
+          <div class="gallery">
+        <div class="item">
+          <img class="project" src="portfolio.png" alt="pic"> <br>
+          <h3>My Porfolio Website</h3>
+          <p>A personal site showcasing my Skills, <br>Projects, and 
+            contact info. <br>
+            Tech: HTML,CSS, and JavaScript <br>
+            Live demo & Github Code.
+          </p>
+        </div>
+
+        <div class="item">
+          <img class="project" src="Bakery.png" alt="pic"> <br>
+          <h3>Bakery Website</h3>
+          <p>A responsive bakery website with product <br> menu and contact form. <br>
+            Tech: HTML,CSS, and JavaScript <br>
+            Live demo & Github Code.
+          </p>
+        </div>
+
+        <div class="item">
+          <img class="project" src="To do list.png" alt="pic"> <br>
+          <h3>To-do list App</h3>
+          <p>A simple app to add,mark,and delete tasks.
+           <br>
+            Tech: HTML,CSS, and JavaScript <br>
+            Live demo & Github Code.
+          </p>
+        </div>
+
+        <div class="item">
+          <img class="project" src="bulb.png" alt="pic"> <br>
+          <h3>Bulb</h3>
+          <p>Built a turn on/off bulb. <br>
+            Tech: HTML,CSS, and JavaScript. <br>
+            Live demo & Github Code.
+          </p>
+        </div>
+         </div>
+
+        </section>
+        
+        <section id="contact">
+          <h1>Contact</h1>
+            <div class="content">
+              <div class="contact">
+              <h2 style="color: blueviolet;">Let's Connect!</h2> <br>
+              <p>I'm open to freelance projects, internships, or collaboration. <br>
+                 Feel free to reach out for anything whether it's a question, <br>
+                feedback, or an opportunity.</p> <br>
+                  <i class="fa-solid fa-location-dot"></i>
+                Location:Karachi,Pakistan <br>
+              <i class="fa-solid fa-phone-volume"></i>
+                Contact:03004711601 <br>
+                <i class="fa-brands fa-linkedin"></i>
+                <a class="log" href="https://www.linkedin.com/in/tejan-das-578a7a36a/">My LinkedIn</a>
+                <br>
+                <i class="fa-brands fa-github"></i>
+                <a class="log" href="https://github.com/Tejan-Das">My GitHub</a> 
+                </div>
+                <br><br>
+
+                <div class="form">
+                  <h2 style="color: blueviolet;">Contact Form</h2>
+        <form action="">
+       <div class="form-group">
+      <label for="name">Name</label> <br>
+      <input type="text" class="form-control" id="name" placeholder="Name"> <br>
+       </div>
+       <div class="form-group">
+      <label for="Email">Email</label> <br>
+     <input type="email" class="form-control" id="Email" placeholder="xyz@gmail.com"> <br>  
+         </div> 
+       <textarea name="textarea" placeholder="Message..."></textarea> <br> 
+     
+      <button id="hello" type="submit" class="btn btn-default" onclick="alert('Form submitted')">Submit</button>
+          </form>
+         </div>
+          </div>
+        </section>
+        <footer>
+          
+            &copy;2025Tejan| All Rights Reserved. <br>
+            Follow me On: <br>
+            <div class="icons">
+               <i class="fa-brands fa-facebook"></i>
+               <i class="fa-brands fa-linkedin"></i>
+               <i class="fa-brands fa-instagram"></i>
+            </div> 
+        
+        </footer>
+
+
+    <script>
+      function toggleMenu(){
+        document.getElementById('nav').classList.toggle('active');
+      }
+    </script>
+</body>
+</html> 
